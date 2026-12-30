@@ -28,6 +28,9 @@ sd card module
 
 <img width="1300" height="850" alt="_MG_9313" src="https://github.com/user-attachments/assets/4d8d2ea7-3968-42d5-b501-cfaf1e685f27" />
 
+<img width="600" height="800" alt="WhatsApp Image 2026-12-30 at 10 26 12 PM" src="https://github.com/user-attachments/assets/9827ed73-fd0d-433f-ba0c-89df4c803de7" />
+
+
 ### this is smo until 2nd of july 2026 the next update with implemnting all feautres after 2 weeks
 
 ## finished features:
